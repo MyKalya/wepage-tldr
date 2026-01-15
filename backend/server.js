@@ -50,6 +50,11 @@ function checkRateLimit(ip) {
 cleanupRateLimit();
 setInterval(cleanupRateLimit, 60 * 60 * 1000); // Every hour
 
+// Root endpoint
+app.get('/', (req, res) => {
+  res.send('ok');
+});
+
 // Health check endpoint
 app.get('/health', (req, res) => {
   res.json({ ok: true });
