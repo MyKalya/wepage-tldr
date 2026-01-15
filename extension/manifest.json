@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Webpage TLDR",
+  "version": "1.0.0",
+  "description": "A minimal Chrome extension for webpage summaries",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"]
+    }
+  ],
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://*/*",
+    "https://*/*"
+  ]
+}

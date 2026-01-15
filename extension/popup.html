@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webpage TLDR</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Webpage TLDR</h1>
+    <p class="tagline">built by mathushan</p>
+    <a href="#" id="settingsToggle" class="settings-toggle">⚙️ Settings</a>
+  </div>
+  <div class="input-group" id="settingsGroup" style="display: none;">
+    <label for="backendUrl">Backend URL</label>
+    <input type="text" id="backendUrl" value="http://localhost:8787" placeholder="http://localhost:8787">
+  </div>
+  <button id="summarizeBtn">Summarize this page</button>
+  <div id="error"></div>
+  <div id="loading">
+    <span>Loading</span>
+    <span class="loading-dots">
+      <span class="loading-dot"></span>
+      <span class="loading-dot"></span>
+      <span class="loading-dot"></span>
+    </span>
+  </div>
+  <div id="results">
+    <div class="section">
+      <h2>TLDR</h2>
+      <p id="tldr"></p>
+    </div>
+    <div class="section">
+      <h2>Key points</h2>
+      <ul id="keyPoints"></ul>
+    </div>
+    <div class="section">
+      <h2>Why it matters</h2>
+      <ul id="whyItMatters"></ul>
+    </div>
+    <div class="section">
+      <h2>What to expect</h2>
+      <ul id="whatToExpect"></ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
